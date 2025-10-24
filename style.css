@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Tenor+Sans&display=swap');
+
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: 'Lora';
+  background-color: #FFF8FC;
+}
+
+header {
+  background-color: #fbd5e5;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 140px;
+  border: 2px solid black;
+}
+
+header img {
+  width: 8%;
+  border: 2px solid black;
+}
+
+.container-fluid {
+  width: 40%;
+  border: 2px solid black;
+  margin-top: 4rem;
+  margin-bottom: 4rem;
+}
+
+.container-fluid-titulo {
+  font-size: 2rem;
+  color: #C30101;
+  border: 2px solid black;
+  text-align: center;
+}
+
+.container-fluid-text {
+  font-size: 1rem;
+  color: #454645;
+  border: 2px solid black;
+  text-align: justify;
+}
+
+footer {
+    border: 2px solid black;
+}
+
+.conheca-produtos {
+    border: 2px solid black;
+}
+
+.galeria{
+    border: 2px solid black;
+}
+
+.galeria-de-foto img {
+    width: 100%;
+    border: 2px solid black;
+}
